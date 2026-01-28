@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+        }
+
+        header {
+            background-color: #007bff;
+            color: white;
+            padding: 25px 0;
+            text-align: center;
+            box-shadow: 0 3px 5px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .product {
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .product:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+        }
+
+        .product img {
+            width: 100%;
+            display: block;
+        }
+
+        .product-details {
+            padding: 15px;
+            text-align: center;
+        }
+
+        .product-details h3 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+        .product-details p {
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        .product-details .price {
+            font-weight: bold;
+            color: #007bff;
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+
+        .product-details button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 0.95rem;
+            transition: background-color 0.3s;
+        }
+
+        .product-details button:hover {
+            background-color: #0056b3;
+        }
+
+        @media(max-width: 600px) {
+            header h1 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Productos</h1>
+    </header>
+
+    <div class="container">
+        <div class="products">
+            <div class="product">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpoDBxXaX-LPUETH7wHi1mRFciGkwzB8DTrg&s" alt="Producto 1">
+                <div class="product-details">
+                    <h3>GTA 6</h3>
+                    <p>PS5</p>
+                    <div class="price">80.00€</div>
+                    <button>Agregar al carrito</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOFAgIkEYmcRIJp766wrfex7CO4HvYAbB8Vg&s" alt="Producto 2">
+                <div class="product-details">
+                    <h3>WOLVERINE</h3>
+                    <p>PS5</p>
+                    <div class="price">70.00€</div>
+                    <button>Agregar al carrito</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRQgkK81-r1e5dg952CcBtITUd78OetFu5xg&s" alt="Producto 3">
+                <div class="product-details">
+                    <h3>SUBNAUTICA 2</h3>
+                    <p>PS5</p>
+                    <div class="price">60.00€</div>
+                    <button>Agregar al carrito</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

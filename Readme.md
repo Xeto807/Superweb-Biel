@@ -4,11 +4,11 @@
 
 **ESTRUCTURA DE LA WEB:**
 
-- /html: escriu ací que trobarem en aquest directori 
+- /html: index.html, welcome.html, productos.html 
 
-- /css: escriu ací que trobarem en aquest directori
+- /css: styles.css
 
-- /js: escriu ací que trobarem en aquest directori
+- /js: script.js
 
 - Readme.md: arxiu on s'explica en què consisteix aquest projecte web
 
@@ -16,3 +16,4 @@
 
 - index.html : web home
 - welcome.html : web de benvinguda
+- productos.html : web dels nostres productes
